@@ -8,10 +8,10 @@ My hands-on project work includes Linux, Docker, Python, networking, virtualizat
 
 These repositories are private and available to invited reviewers. The descriptions reflect the published code and its current validation scope.
 
-- **Media Assembly Tools** — A Python and FFmpeg CLI for ordering and joining video chunks, with stream checks, optional transcode profiles, synthetic-media tests, and GitHub Actions CI.
-- **Media Recovery Tools** — A reconstructed Python utility that identifies recognizable MP4/MOV CHK files from signatures and copies them without changing the originals. It does not repair damaged media.
-- **Unraid Deployment Examples** — Generic Docker Compose references and an offline backup script for common self-hosted services. These are examples, not exports of a running server.
-- **RouterOS Segmentation** — A fictional RouterOS v7 VLAN and firewall lab architecture with access policy and rollback instructions. It has static checks; it has not been applied to a router.
-- **Faster Whisper Camera Audio Fallback** — Camera-specific Python scripts that select or fall back among audio sources before GPU transcription. This repository has no automated test suite yet.
+- **[Media Assembly Tools](https://github.com/BloodshedRomance/media-assembly-tools)** — A Python and FFmpeg CLI for ordering and joining video chunks, with stream checks, optional transcode profiles, synthetic-media tests, and GitHub Actions CI.
+- **[Media Recovery Tools](https://github.com/BloodshedRomance/media-recovery-tools)** — A reconstructed Python utility that identifies recognizable MP4/MOV CHK files from signatures and copies them without changing the originals. It does not repair damaged media.
+- **[Unraid Deployment Examples](https://github.com/BloodshedRomance/unraid-deployment-examples)** — Generic Docker Compose references and an offline backup script for common self-hosted services. These are examples, not exports of a running server.
+- **[RouterOS Segmentation](https://github.com/BloodshedRomance/routeros-segmentation)** — A fictional RouterOS v7 VLAN and firewall lab architecture with access policy and rollback instructions. It has static checks; it has not been applied to a router.
+- **[Faster Whisper Camera Audio Fallback](https://github.com/BloodshedRomance/faster-whisper-camera-audio-fallback)** — Camera-specific Python scripts that select or fall back among audio sources before GPU transcription. This repository has no automated test suite yet.
 
 I can grant repository access to interviewers who need to review the source. Each project README documents setup, usage, validation, and limitations.
